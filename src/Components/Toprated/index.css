@@ -1,0 +1,80 @@
+.toprated-container {
+  height: 100vh;
+  width: 100vw;
+}
+.toprated-failure-container {
+  height: 90vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.toprated-failure-heading {
+  font-family: 'Roboto';
+  font-size: 180%;
+  font-weight: bold;
+}
+.toprated-failure-paragraph {
+  font-family: 'Roboto';
+  font-size: 120%;
+}
+.toprated-failure-image {
+  height: 40vh;
+}
+.toprated-failure-btn {
+  height: 5vh;
+  width: 10vw;
+  border-width: 0px;
+  border-radius: 5px;
+  color: white;
+  font-family: 'Roboto';
+  background-color: #6366f1;
+}
+.toprated-loading-container {
+  height: 90vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.toprated-success-container {
+  height: 90vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 3vh;
+  overflow-y: auto;
+}
+.toprated-list-container {
+  height: auto;
+  width: 95vw;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 767px) {
+  .toprated-failure-image {
+    height: 30vh;
+  }
+  .toprated-list-container {
+    margin-left: 0px;
+    padding-left:3vw;
+  }
+  .toprated-failure-heading {
+    font-size: 120%;
+  }
+  .toprated-failure-paragraph {
+    font-size: 80%;
+  }
+  .toprated-failure-btn {
+    width: 15vw;
+  }
+}
+@media screen and (min-width: 1201px) {
+  .toprated-list-container {
+    padding-left: 10vw;
+  }
+}

@@ -1,0 +1,74 @@
+.list-element {
+  height: auto;
+  width: 20%;
+  background-color: black;
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 20px;
+  padding-left: 1vw;
+  padding-right: 1vw;
+  padding-top: 3vh;
+  padding-bottom: 3vh;
+}
+.poster-image {
+  height: 30vh;
+}
+.poster-heading {
+  color: white;
+  font-size: 90%;
+  text-align: center;
+}
+.poster-paragraph {
+  color: white;
+  font-size: 70%;
+}
+.poster-btn {
+  height: 5vh;
+  width: 10vw;
+  border-width: 0px;
+  border-radius: 5px;
+  color: white;
+  font-family: 'Roboto';
+  background-color: #6366f1;
+}
+@media screen and (max-width: 767px) {
+  .list-element {
+    width: 45%;
+  }
+  .poster-image {
+    height: 20vh;
+  }
+  .poster-btn {
+    width: 100%;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .list-element {
+    width: 30%;
+  }
+  .poster-image {
+    height: 20vh;
+  }
+  .poster-btn {
+    width: 100%;
+  }
+  .poster-paragraph {
+    font-size: 120%;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  .list-element {
+    width: 30%;
+  }
+  .poster-image {
+    height: 20vh;
+  }
+  .poster-heading {
+    font-size: 150%;
+  }
+  .poster-paragraph {
+    font-size: 100%;
+  }
+}

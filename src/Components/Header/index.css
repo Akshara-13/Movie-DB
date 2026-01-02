@@ -1,0 +1,121 @@
+.nav-container {
+  height: 10vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  padding-left: 1vw;
+  padding-right: 1vw;
+}
+.nav-heading {
+  font-family: 'Roboto';
+  font-size: 180%;
+  color: white;
+}
+.nav-button-container {
+  height: 100%;
+  width: 33vw;
+  display: flex;
+  background-color: transparent;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-button {
+  height: 5vh;
+  width: 10vw;
+  font-family: 'Roboto';
+  font-size: 110%;
+  background-color: transparent;
+  border-width: 0px;
+  color: white;
+}
+.nav-card {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 1vw;
+  padding-right: 1vw;
+}
+.input {
+  width: 80%;
+  height: 100%;
+}
+.search-btn {
+  height: 100%;
+  width: 20%;
+  color: white;
+  background-color: rgb(72, 158, 237);
+  border-width: 0px;
+}
+.input-container {
+  height: 50%;
+  width: 60%;
+
+  padding: 0px;
+}
+.icon {
+  display: none;
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .nav-button {
+    width: 13vw;
+    font-size: 90%;
+  }
+  .nav-button-container {
+    width: 50vw;
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 767px) {
+  .nav-button {
+    width: 15vw;
+    font-size: 80%;
+  }
+  .nav-button-container {
+    width: 55vw;
+  }
+}
+@media screen and (max-width: 575px) {
+  .nav-heading {
+    font-size: 130%;
+  }
+  .nav-button {
+    width: 20vw;
+    font-size: 70%;
+  }
+  .nav-button-container {
+    width: 65vw;
+  }
+}
+@media screen and (max-width: 767px) {
+  .nav-heading {
+    font-size: 120%;
+    margin-right: 4vw;
+  }
+
+  .input {
+    width: 65%;
+  }
+  .search-btn {
+    width: 13vw;
+    font-size: 60%;
+  }
+  .nav-container {
+    flex-direction: column;
+  }
+  .nav-button-container {
+    width: 100%;
+  }
+  .nav-card {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 1vw;
+    padding-right: 1vw;
+  }
+}
